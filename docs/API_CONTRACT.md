@@ -1,0 +1,1 @@
+See local docs/API_CONTRACT.md for full content.
