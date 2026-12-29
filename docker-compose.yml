@@ -1,0 +1,29 @@
+services:
+  app:
+    build: .
+    ports:
+      - "8787:8787"
+    environment:
+      NODE_ENV: production
+      PORT: 8787
+      APP_ORIGIN: http://localhost:8787
+      SETTINGS_ENCRYPTION_KEY: change-me
+      ADMIN_PASSWORD: change-me
+    volumes:
+      - mapverse-data:/app/data
+
+volumes:
+  mapverse-data:
+
+# Optional PostGIS profile is not used by the current Node runtime.
+# services:
+#   postgres:
+#     image: postgis/postgis:16-3.4
+#     profiles: ["postgres"]
+#     environment:
+#       POSTGRES_DB: mapverse
+#       POSTGRES_PASSWORD: change-me
+#     volumes:
+#       - postgres-data:/var/lib/postgresql/data
+# volumes:
+#   postgres-data:
