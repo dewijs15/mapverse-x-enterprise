@@ -1,0 +1,20 @@
+{
+  "productName": "MAPVERSE X",
+  "version": "1.0.0",
+  "identifier": "com.mapverse.enterprise",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:3000",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "MAPVERSE X ENTERPRISE",
+        "width": 1280,
+        "height": 800
+      }
+    ]
+  }
+}
